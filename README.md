@@ -8,6 +8,3 @@ trials, collect Characteristics and climb the Sequence ladder.
 - Swappable "masks" that change my name and the page's colours
 - Tarot-style reading and a hidden whisper terminal
 - Works on desktop and mobile, with optional sound
-
-Live site: https://anshplayzz009.github.io
-Built with plain HTML, CSS and JavaScript. No frameworks or build step.
